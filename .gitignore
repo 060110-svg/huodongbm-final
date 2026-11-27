@@ -1,0 +1,11 @@
+# IDE（外层工程配置；子项目各自的 .idea 由子项目 .gitignore 覆盖）
+.idea/
+.vscode/
+*.iml
+
+# 迁移期产生的备份归档，不入库
+legacy-thymeleaf-frontend-backup-*.tar.gz
+
+# 系统文件
+.DS_Store
+Thumbs.db
